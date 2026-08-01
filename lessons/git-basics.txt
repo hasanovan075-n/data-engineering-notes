@@ -1,0 +1,10 @@
+Git is a version control system.
+
+A repository stores project files and their history.
+
+Commit saves changes to the local history.
+
+Push sends local commits to a remote repository.
+
+Pull brings remote changes to the local repository.O
+
